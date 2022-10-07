@@ -86,11 +86,6 @@ function blob_fixup() {
             [ "$2" = "" ] && return 0
             sed -i "s|/system/system_ext|/system_ext|g" "${2}"
             ;;
-        vendor/etc/seccomp_policy/atfwd@2.0.policy)
-            [ "$2" = "" ] && return 0
-            grep -q "gettid: 1" "${2}" || echo -e "\ngettid: 1" >> "${2}"
-            grep -q "lseek: 1" "${2}" || echo -e "\nlseek: 1" >> "${2}"
-            ;;
         system_ext/etc/seccomp_policy/tcmd.policy)
             [ "$2" = "" ] && return 0
             grep -q "lseek: 1" "${2}" || echo -e "\nlseek: 1" >> "${2}"
