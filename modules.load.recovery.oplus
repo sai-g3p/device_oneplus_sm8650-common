@@ -51,6 +51,7 @@ oplus_camera_aw37004.ko
 oplus_charger_present.ko
 oplus_chg_v2.ko
 oplus_ft3683g.ko
+oplus_ft3685g.ko
 oplus_ftm_mode.ko
 oplus_haptic.ko
 oplus_hbp_core.ko
@@ -74,6 +75,5 @@ oplus_storage_log.ko
 oplus_trackpoint_report.ko
 oplus_uprobe.ko
 oplus_wireless_pen.ko
-oplus_thermal_vendor_hooks.ko
 qbridge.ko
 test-kit.ko
