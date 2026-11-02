@@ -123,7 +123,6 @@ function blob_fixup() {
         vendor/lib64/libdpps.so|vendor/lib64/libsnapdragoncolor-manager.so \
        |odm/lib64/libdisplaycolorfeature.so \
        |odm/lib64/libdisplayfossfeature_nature.so \
-       |vendor/bin/qvrdatauploader \
        |odm/bin/hw/vendor-oplus-hardware-touch-V2-service \
        |odm/bin/touchDaemon)
             [ "$2" = "" ] && return 0
