@@ -146,6 +146,10 @@ function blob_fixup() {
             sed -i "6i\    setenv JE_MALLOC_ZERO_FILLING 1" "${2}"
             [ "$2" = "" ] && return 0
             ;;
+        odm/etc/izat.conf)
+            [ "$2" = "" ] && return 0
+            sed -i "/^PROCESS_NAME=lowi-server$/,/^$/ s/^PROCESS_STATE=DISABLED/PROCESS_STATE=ENABLED/" "${2}"
+            ;;
         vendor/etc/libnfc-nci.conf)
             [ "$2" = "" ] && return 0
             sed -i "s/NFC_DEBUG_ENABLED=1/NFC_DEBUG_ENABLED=0/" "${2}"
