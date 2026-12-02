@@ -35,3 +35,10 @@ configure_vm_parameters
 
 # Run default post boot configuration
 /vendor/bin/sh /vendor/bin/init.kernel.post_boot-cliffs_default_3_4_1.sh
+
+#config fg and top cpu shares
+echo 5120 > /dev/cpuctl/top-app/cpu.shares
+echo 4096 > /dev/cpuctl/foreground/cpu.shares
+
+#config general cpu shares
+echo 2048 > /dev/cpuctl/general/cpu.shares
