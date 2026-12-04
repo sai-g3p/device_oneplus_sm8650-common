@@ -571,12 +571,6 @@ PRODUCT_COPY_FILES += \
     frameworks/native/data/etc/android.hardware.sensor.stepcounter.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.sensor.stepcounter.xml \
     frameworks/native/data/etc/android.hardware.sensor.stepdetector.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.sensor.stepdetector.xml
 
-# Charger
-PRODUCT_PACKAGES += \
-    vendor.oplus.hardware.charger-V11-service \
-    gauged \
-    wlschgd
-
 # Sensors (wake)
 $(call soong_config_set,oplus_sensors,uses_tap_sensor,true)
 $(call soong_config_set,oplus_sensors,uses_double_tap_sensor,true)
