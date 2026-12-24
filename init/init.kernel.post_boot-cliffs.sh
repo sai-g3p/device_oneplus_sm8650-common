@@ -42,3 +42,6 @@ echo 4096 > /dev/cpuctl/foreground/cpu.shares
 
 #config general cpu shares
 echo 2048 > /dev/cpuctl/general/cpu.shares
+
+echo 0-2 > /dev/cpuset/system-background/cpus
+echo 0-5 > /dev/cpuset/foreground/cpus
